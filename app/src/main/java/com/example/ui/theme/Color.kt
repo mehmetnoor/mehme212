@@ -1,0 +1,53 @@
+package com.example.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Core Dark Sanctuary Palette (Midnight Emerald & Antique Gold)
+val MidnightVoid = Color(0xFF061116)
+val ObsidianEmerald = Color(0xFF0B1C23)
+val DeepSlateTeal = Color(0xFF102730)
+val SurfaceElevatedDark = Color(0xFF16323C)
+val SurfaceGlassDark = Color(0xB810262E)
+val AntiqueGold = Color(0xFFE5B968)
+val BrightGold = Color(0xFFF3D28F)
+val MutedGold = Color(0xFF9E7F43)
+val LuminousTeal = Color(0xFF4AC7B8)
+val SoftCyan = Color(0xFF7AD8CE)
+val WarmParchment = Color(0xFFF4EFE4)
+val MistSecondary = Color(0xFFA7BCC0)
+val SubtleBorderDark = Color(0x33E5B968)
+val HairlineDark = Color(0x1FFFFFFF)
+
+// Core Light Sanctuary Palette (Ivory Alabaster & Andalusian Emerald)
+val AlabasterCanvas = Color(0xFFF7F3EA)
+val WarmCreamSurface = Color(0xFFFFFFFF)
+val SoftSandCard = Color(0xFFEFE9DC)
+val AndalusianEmerald = Color(0xFF0E4F46)
+val DeepPine = Color(0xFF093630)
+val BurnishedGold = Color(0xFFB37E24)
+val GoldContainerLight = Color(0xFFF7EAD0)
+val TealAccentLight = Color(0xFF1D7A72)
+val InkCharcoal = Color(0xFF162426)
+val SlateMutedLight = Color(0xFF566B6E)
+val SubtleBorderLight = Color(0x2E0E4F46)
+
+// Status & Weather Accents
+val SunriseAmber = Color(0xFFF0A24D)
+val SunsetCoral = Color(0xFFE2725B)
+val RainSkyBlue = Color(0xFF58A6E8)
+val AlignedEmerald = Color(0xFF39D98A)
+val ErrorCoral = Color(0xFFE56B6F)
+
+// Dynamic Sky Gradients for Prayer Windows
+val FajrTop = Color(0xFF182442)
+val FajrBottom = Color(0xFF4E3B59)
+val SunriseTop = Color(0xFF1D3E52)
+val SunriseBottom = Color(0xFF8A5E42)
+val DhuhrTop = Color(0xFF0D2F3F)
+val DhuhrBottom = Color(0xFF19515E)
+val AsrTop = Color(0xFF162B3A)
+val AsrBottom = Color(0xFF4C4332)
+val MaghribTop = Color(0xFF1B1F38)
+val MaghribBottom = Color(0xFF6A383E)
+val IshaTop = Color(0xFF071319)
+val IshaBottom = Color(0xFF122C36)

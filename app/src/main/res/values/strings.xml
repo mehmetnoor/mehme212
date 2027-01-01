@@ -1,0 +1,80 @@
+<resources>
+    <string name="app_name">ميقات</string>
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_weather">الطقس</string>
+    <string name="nav_qibla">القبلة</string>
+    <string name="nav_settings">الإعدادات</string>
+
+    <string name="prayer_fajr">الفجر</string>
+    <string name="prayer_sunrise">الشروق</string>
+    <string name="prayer_dhuhr">الظهر</string>
+    <string name="prayer_asr">العصر</string>
+    <string name="prayer_maghrib">المغرب</string>
+    <string name="prayer_isha">العشاء</string>
+    <string name="prayer_midnight">منتصف الليل</string>
+    <string name="prayer_last_third">الثلث الأخير</string>
+
+    <string name="next_prayer_prefix">المتبقي لصلاة</string>
+    <string name="current_prayer_badge">الوقت الحالي</string>
+    <string name="prayer_schedule_title">مواقيت الصلاة اليوم</string>
+    <string name="night_times_title">أوقات الليل المباركة</string>
+
+    <string name="clock_mode_analog">عقارب</string>
+    <string name="clock_mode_digital">رقمية</string>
+    <string name="ambient_clock_cd">وضع الساعة الكاملة</string>
+    <string name="exit_ambient_cd">إغلاق وضع الساعة الكاملة</string>
+    <string name="am_label">ص</string>
+    <string name="pm_label">م</string>
+
+    <string name="weather_feels_like">المحسوسة</string>
+    <string name="weather_humidity">الرطوبة</string>
+    <string name="weather_wind">الرياح</string>
+    <string name="weather_uv">الأشعة UV</string>
+    <string name="weather_pressure">الضغط</string>
+    <string name="weather_visibility">الرؤية</string>
+    <string name="weather_precipitation">الهطول</string>
+    <string name="weather_hourly_title">التوقعات الساعية</string>
+    <string name="weather_daily_title">توقعات 7 أيام</string>
+    <string name="weather_sun_arc_title">مسار الشمس اليوم</string>
+    <string name="weather_today_label">اليوم</string>
+    <string name="weather_refresh_cd">تحديث الطقس والمواقيت</string>
+
+    <string name="qibla_title">اتجاه القبلة</string>
+    <string name="qibla_aligned">أنت الآن باتجاه القبلة تماماً</string>
+    <string name="qibla_turn_right">أدر الهاتف قليلاً إلى اليمين</string>
+    <string name="qibla_turn_left">أدر الهاتف قليلاً إلى اليسار</string>
+    <string name="qibla_angle_label">زاوية القبلة من الشمال</string>
+    <string name="qibla_distance_label">المسافة إلى الكعبة المشرفة</string>
+    <string name="qibla_km_unit">كم</string>
+    <string name="qibla_no_sensor_note">جهازك لا يحتوي على مستشعر بوصلة. يمكنك الاعتماد على زاوية القبلة الموضحة من الشمال الحقيقي.</string>
+    <string name="qibla_calibration_hint">للحصول على أدق توجيه، حرّك الهاتف على شكل رقم 8 بعيداً عن المعادن.</string>
+
+    <string name="location_picker_title">اختر المدينة</string>
+    <string name="location_search_hint">ابحث عن مدينة أو دولة...</string>
+    <string name="location_use_gps">استخدام موقعي الحالي (GPS)</string>
+    <string name="location_popular_title">مدن مختارة</string>
+    <string name="location_permission_denied">تم رفض إذن الموقع. يمكنك البحث واختيار مدينتك يدوياً.</string>
+    <string name="location_gps_error">تعذر تحديد موقعك تلقائياً. يرجى تفعيل الموقع أو اختيار مدينة من القائمة.</string>
+    <string name="location_detecting">جاري تحديد موقعك...</string>
+
+    <string name="settings_title">الإعدادات والتخصيص</string>
+    <string name="settings_section_prayer">إعدادات الصلاة</string>
+    <string name="settings_section_clock">الساعة والمظهر</string>
+    <string name="settings_section_weather">الطقس والوحدات</string>
+    <string name="settings_calc_method">طريقة الحساب</string>
+    <string name="settings_madhab">المذهب الفقهي (العصر)</string>
+    <string name="settings_default_clock">النمط الافتراضي للساعة</string>
+    <string name="settings_24h_format">نظام 24 ساعة</string>
+    <string name="settings_arabic_numerals">الأرقام العربية الشرقية (١٢٣)</string>
+    <string name="settings_temp_unit">وحدة الحرارة</string>
+    <string name="settings_theme">مظهر التطبيق</string>
+    <string name="settings_theme_dark">داكن</string>
+    <string name="settings_theme_light">فاتح</string>
+    <string name="settings_theme_system">تلقائي</string>
+
+    <string name="status_offline_calc">حساب فلكي محلي (دون اتصال)</string>
+    <string name="status_live_synced">محدّث مباشرة</string>
+    <string name="status_updating">جاري التحديث...</string>
+    <string name="retry">إعادة المحاولة</string>
+    <string name="close">إغلاق</string>
+</resources>
